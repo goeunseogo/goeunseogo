@@ -1,16 +1,19 @@
-## Hi there 👋
+# 고은서 | Eunseo Ko
 
-<!--
-**goeunseogo/goeunseogo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+디지털미디어를 전공하고 소프트웨어융합을 복수전공합니다. 웨어러블 앱 개발과 콘텐츠 리서치 프로젝트에서 맡은 역할과 작업을 기록합니다.
 
-Here are some ideas to get you started:
+## 프로젝트
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### AION · 통합학급 지원 캡스톤
+
+- 갤럭시 워치의 심박 데이터를 활용하는 보조 모듈을 담당했습니다.
+- 아동별 평소 심박을 기준으로 삼고, 행동 감지와 심박 상승이 함께 나타날 때 교사에게 알리는 흐름을 팀과 설계했습니다.
+- 워치에서 측정한 심박 신호가 교사 앱 알림으로 전달되는 것을 확인했습니다.
+
+### Content Studio · 콘텐츠 리서치 협업
+
+- 쇼츠 제작 과정에서 출처와 사실을 검토할 수 있도록 자료 검증 절차와 팩트 원장 도입을 PR로 제안했습니다.
+
+### PongGame · Unity 미니게임 실습
+
+- C# 스크립트와 Unity 씬을 담은 초기 학습 프로젝트입니다. [저장소 보기](https://github.com/goeunseogo/PongGame)
